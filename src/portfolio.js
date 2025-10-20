@@ -315,9 +315,9 @@ const degrees = {
       alt_name: "Leiden University",
       duration: "2025-2027",
       descriptions: [
-        "⚡ I have taken varity of courses related to Artificial Intelligence which correspond to Explainable AI, Graph Machine Learning, Computer Vision etc.",
-        "⚡ Apart from this, I have also done research assistantship. As part of it, I have worked on creating new algorithms in Graph ML and Network Science.",
-        "⚡ During my time at university, I was also associated with multimedia department. As part of it, I have worked on some documentry films and interviews.",
+        "⚡ I have taken varity of courses related to Artificial Intelligence which correspond to Deep Learning, Urban Computing with Machine Learning and Data-driven Policy Making etc.",
+        "⚡ I am also working on practical projects like building Large Langauge Models (LLMs) for edge devices like cellphones, and crowd flow prediction with Convolutional Neural Networks (CNNs).",
+        "⚡ During my time at university, I am focused in learning more about advanced AI techniques and their applications to real-world problems, with the goal of becoming a proficient AI engineer.",
       ],
       website_link:
         "https://www.universiteitleiden.nl/en/education/study-programmes/master/computer-science/artificial-intelligence",
@@ -444,7 +444,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "I have worked on a range of projects involving data science, reinforcement learning, and neural networks. Highlights include a hybrid PINN-GNN model for pollution forecasting, adaptive DDPG for RL research, and financial time series prediction. I also built a deployed air quality forecasting app, bluffing agents using Theory of Mind, digit classification models, and a small-scale LLM project with attention mechanisms.",
+    "I have worked on a range of projects involving data science, reinforcement learning, and neural networks. Highlights include a publication about Physics-informed Graph Neural Networks model for pollution forecasting, adaptive DDPG for RL research, and financial time series prediction. I also built a deployed air quality forecasting app, bluffing agents using Theory of Mind, digit classification models, and a small-scale LLM project with attention mechanisms.",
   avatar_image_path: "projects_image.svg",
 };
 
@@ -456,13 +456,16 @@ const publicationsHeader = {
 
 const publications = {
   data: [
-    // {
-    //   id: "neuro-symbolic-sudoku-solver",
-    //   name: "Neuro-Symbolic Sudoku Solver",
-    //   createdAt: "2023-07-02T00:00:00Z",
-    //   description: "Paper published in KDD KiML 2023",
-    //   url: "https://arxiv.org/abs/2307.00653",
-    // },
+    {
+      id: "PIGNN",
+      name:
+        "Physics-Informed Graph Neural Networks for Air Pollution Forecasting in the Netherlands",
+      createdAt: "2025-10-07T00:00:00Z",
+      description:
+        "Paper published in Proceedings of Machine Learning Research (PMLR) from European Conference on Artificial Intelligence (ECAI) 2025 ",
+      url:
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i1-m_D0AAAAJ&citation_for_view=i1-m_D0AAAAJ:9yKSN-GCB0IC",
+    },
     // {
     //   id: "mdp-diffusion",
     //   name: "MDP-Diffusion",
@@ -486,7 +489,7 @@ const contactPageData = {
     title: "Contact Me",
     profile_image_path: "rachel_icon.JPG",
     description:
-      "I am available on almost every social media. You can message me, I will reply within 24 hours. I can help you with ML, AI, React, Android, Cloud and Opensource Development.",
+      "Thank you for visiting my portfolio! If you have any questions, collaboration ideas, or just want to connect, feel free to reach out via email or connect with me on LinkedIn. I look forward to hearing from you!",
   },
   blogSection: {
     title: "Driven by passion, defined by efficiency",

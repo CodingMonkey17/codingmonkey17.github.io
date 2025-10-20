@@ -3,11 +3,11 @@ import "./Skills.css";
 import SoftwareSkill from "../../components/softwareSkills/SoftwareSkill";
 import { skills } from "../../portfolio";
 import { Fade } from "react-reveal";
-import DataScienceImg from "./DataScienceImg";
-import FullStackImg from "./FullStackImg";
-import CloudInfraImg from "./CloudInfraImg";
-// import MLImg from "./MLImg";
-import DesignImg from "./DesignImg";
+// import DataScienceImg from "./DataScienceImg";
+// import FullStackImg from "./FullStackImg";
+// import CloudInfraImg from "./CloudInfraImg";
+// // import MLImg from "./MLImg";
+// import DesignImg from "./DesignImg";
 
 // function GetSkillSvg(props) {
 //   if (props.fileName === "DataScienceImg")
