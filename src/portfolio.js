@@ -88,7 +88,7 @@ const skills = {
   data: [
     {
       title: "Artificial Intelligence",
-      imagePath: "AIhuman.svg",
+      imagePath: "AI.05f8b139.svg",
       skills: [
         "⚡ Built scalable AI systems using supervised, unsupervised, and reinforcement learning techniques",
         "⚡ Designed time series models for forecasting and anomaly detection in real-world datasets",
@@ -134,7 +134,7 @@ const skills = {
     {
       title: "Machine Learning for Societal Benefit",
       // imagePath: "Technology.svg",
-      imagePath: "AIhuman.svg",
+      imagePath: "society.6cbf6006.svg",
       // fileName: "FullStackImg",
       skills: [
         "⚡ Developed and deployed machine learning models for real-world applications, including air quality forecasting and language understanding",
