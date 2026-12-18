@@ -23,7 +23,7 @@ const greeting = {
   logo_name: "Rachel Hau",
   // nickname: "Chin Man Hau",
   subTitle:
-    "A passionate AI developer committed to creating impactful technologies that advance societal well-being.",
+    "I build AI models with the latest techniques and explore how to integrate them into everyday systems to solve real-world problems.",
   resumeLink:
     "https://drive.google.com/file/d/17jq4oTVoaPrTHtFeDUyFWk8NerjVf6X5/view?usp=sharing",
 
@@ -48,7 +48,7 @@ const socialMediaLinks = [
   },
   {
     name: "LinkedIn",
-    link: "www.linkedin.com/in/rachel-hau17",
+    link: "https://www.linkedin.com/in/rachel-hau17",
     fontAwesomeIcon: "fa-linkedin-in", // Reference https://fontawesome.com/icons/linkedin-in?style=brands
     backgroundColor: "#0077B5", // Reference https://simpleicons.org/?q=linkedin
   },
