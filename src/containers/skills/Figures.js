@@ -32,6 +32,7 @@ export function Forecast() {
   const ref = useRef(null);
   const [position, setPosition] = useState(0);
   useEffect(() => {
+    if (!window.matchMedia || !window.IntersectionObserver) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     let frame,
       visible = false;

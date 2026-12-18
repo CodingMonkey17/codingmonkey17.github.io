@@ -102,9 +102,10 @@ export default function Gallery() {
     [focus, setFocus] = useState(false),
     [visible, setVisible] = useState(false);
   const [paused, setPaused] = useState(
-    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    () => !window.matchMedia || window.matchMedia("(prefers-reduced-motion: reduce)").matches
   );
   useEffect(() => {
+    if (!window.IntersectionObserver) return;
     const observer = new IntersectionObserver(
       ([entry]) => setVisible(entry.intersectionRatio >= 0.5),
       { threshold: 0.5 }
