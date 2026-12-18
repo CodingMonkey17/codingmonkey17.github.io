@@ -14,17 +14,17 @@ export const blueTheme = {
 };
 
 export const brownTheme = {
-  body: "#FFFEFD",
-  text: "#5D2A42",
+  body: "#FBF6ED",
+  text: "#661C32",
   expTxtColor: "#000a12",
-  highlight: "#FFF9EC",
+  highlight: "#F0E3D3",
   dark: "#00072D",
-  secondaryText: "#8D697A",
-  imageHighlight: "#E29F95",
+  secondaryText: "#624E4A",
+  imageHighlight: "#C99D84",
   compImgHighlight: "#E6E6E6",
-  jacketColor: "#FB6376",
-  headerColor: "#E29F9577",
-  splashBg: "#5D2A42",
+  jacketColor: "#852E44",
+  headerColor: "#E9D7C6",
+  splashBg: "#661C32",
 };
 
 export const purpleTheme = {
