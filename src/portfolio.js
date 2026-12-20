@@ -214,28 +214,32 @@ const degrees = {
   degrees: [
     {
       title: "Leiden University",
-      subtitle: "M.Sc. in Computer Science (Artificial Intelligence track)",
+      subtitle:
+        "MSc in Computer Science (Artificial Intelligence specialisation)",
       logo_path: "LU.png",
       alt_name: "Leiden University",
       duration: "2025-2027",
       descriptions: [
-        "⚡ I have taken varity of courses related to Artificial Intelligence which correspond to Deep Learning, Urban Computing with Machine Learning and Data-driven Policy Making etc.",
-        "⚡ I am also working on practical projects like building Large Langauge Models (LLMs) for edge devices like cellphones, and crowd flow prediction with Convolutional Neural Networks (CNNs).",
-        "⚡ During my time at university, I am focused in learning more about advanced AI techniques and their applications to real-world problems, with the goal of becoming a proficient AI engineer.",
+        "Explored advanced AI topics in Brain-Inspired Computing, Urban Computing and Deep Learning.",
+        "Studied entrepreneurship and enterprise architecture to understand how organisations can put AI to work.",
+        "Invited on the strength of academic performance to serve as a teaching assistant for two courses, Urban Computing (UC) and Social Network Analysis for Computer Scientists (SNACS).",
+        "Developing an AI readiness assessment for the master’s thesis, drawing on enterprise architecture to help organisations evaluate their capabilities and plan their next steps towards AI adoption.",
       ],
       website_link:
         "https://www.universiteitleiden.nl/en/education/study-programmes/master/computer-science/artificial-intelligence",
     },
     {
       title: "University of Groningen",
-      subtitle: "B.Sc. in Artificial Intelligence",
+      publication: "/projects#publications",
+      subtitle: "BSc in Artificial Intelligence · Cum Laude",
       logo_path: "rug.png",
       alt_name: "RUG",
       duration: "2022-2025",
       descriptions: [
-        "⚡ Completed key coursework in Signals and Systems, Algorithms and Data Structures, Neural Networks, Object-Oriented Programming, and Machine Learning for Industry Practical.",
-        "⚡ Gained strong mathematical foundations through Linear Algebra and Multivariable Calculus, enabling rigorous development of AI models.",
-        "⚡ Conducted a bachelor research project on Physics-Enhanced Machine Learning for Air Pollution Forecasting, combining domain knowledge with real-world data to support environmental insight.",
+        "Studied signals and systems, algorithms, data structures, neural networks, object-oriented programming and industrial applications of machine learning.",
+        "Built a mathematical foundation in linear algebra and multivariable calculus.",
+        "My academic performance led to a teaching assistant role in Cognitive Psychology.",
+        "My bachelor’s research on physics-informed machine learning for air pollution forecasting earned a 9/10 and grew into a published paper.",
       ],
       website_link:
         "https://www.rug.nl/bachelors/artificial-intelligence/?lang=en",
@@ -249,10 +253,9 @@ const certifications = { certifications: [] };
 const experience = {
   title: "Experience",
   subtitle: "Work, Internship and Volunteership",
+  quote: "Opportunities are given to the prepared",
   description:
-    "I have applied my AI and software engineering skills across a range of roles—from developing and deploying LLM-based chatbots and timeseries predictions, to robotics systems with ROS. These roles reflect my ability to build, deploy, and explain AI-powered solutions in both academic and industry settings.",
-
-  header_image_path: "experience.svg",
+    "I’ve always looked for new ways to apply my AI skills and adapt new knowledge from every project.",
   sections: [
     {
       title: "Work",
@@ -265,11 +268,26 @@ const experience = {
           logo_path: "ltgame.jpeg",
           duration: "September 2024 – Present",
           location: "Remote",
-          description:
-            "Led the development of an AI-powered online card game competition platform. Built and deployed RL agents (DQN, PPO, CFR) using PyTorch, TensorFlow, OpenSpiel, RLCard, and PettingZoo. Integrated models into a scalable server for global API-based tournaments and coordinated across cross-functional teams.",
-          color: "#2E86C1",
+          description: [
+            "Led development of an online card game platform and deployed reinforcement learning agents for international tournaments.",
+            "Collaborated with the team to build DeltaMind, a large language model that cross-checks answers against fact-checked sources.",
+            "Compared classifiers, neural networks and graph neural networks to predict suspicious activity in an anti-money laundering study.",
+          ],
         },
 
+        {
+          title: "Teaching Assistant",
+          company:
+            "Leiden University, Leiden Institute of Advanced Computer Science (LIACS)",
+          company_url: "https://liacs.leidenuniv.nl/",
+          logo_path: "LU.png",
+          location: "Leiden, Netherlands",
+          description: [
+            "Led weekly tutorials for two courses with over 60 students each, Urban Computing (UC) and Social Network Analysis for Computer Scientists (SNACS).",
+            "Explained lecture concepts, answered questions and graded assignments with individual feedback.",
+            "Contributed to practice questions to help students prepare for exams.",
+          ],
+        },
         {
           title: "Teaching Assistant",
           company:
@@ -278,21 +296,10 @@ const experience = {
           logo_path: "rug.png",
           duration: "February 2024 – April 2024",
           location: "Groningen, Netherlands",
-          description:
-            "Facilitated weekly tutorial sessions for approximately 20 students, offering guidance on challenging course material and fostering interactive learning. Acted as a liaison between students and faculty by collecting and relaying feedback on lecture content and student needs. Assisted in grading assignments and exams, ensuring consistency, fairness, and alignment with academic standards.",
-          color: "#004586",
-        },
-
-        {
-          title: "Private Tutor",
-          company: "Hong Kong Tutor Association",
-          company_url: "https://www.hkta.edu.hk/en",
-          logo_path: "hkta.png", // Use a relevant icon or leave empty if not available
-          duration: "May 2022 – August 2022",
-          location: "Hong Kong",
-          description:
-            "Provided personalized tutoring in Mathematics, Chinese, and English to primary and secondary school students. Focused on strengthening foundational concepts and improving academic confidence. Adapted teaching methods to suit individual learning styles, resulting in noticeable progress and improved performance within a short period.",
-          color: "#F39C12",
+          description: [
+            "Led weekly Cognitive Psychology tutorials for around 20 students.",
+            "Relayed student feedback to lecturers and helped grade assignments and exams.",
+          ],
         },
       ],
     },
@@ -306,9 +313,10 @@ const experience = {
           logo_path: "ltgame.jpeg",
           duration: "July 2024 – August 2024",
           location: "Macao SAR",
-          description:
-            "Designed and integrated AI-driven features into gaming products to enhance interactivity and player engagement. Focused on developing in-game ChatBots powered by Large Language Models (LLMs), applying generative AI techniques to create dynamic, context-aware experiences. Demonstrated strong technical and communication skills, leading to a direct promotion to a long-term remote Machine Learning Engineer role after the internship.",
-          color: "#27AE60",
+          description: [
+            "Built in-game chatbots that used large language models to respond to players in context.",
+            "Joined the team as a remote Machine Learning Engineer after the internship.",
+          ],
         },
       ],
     },
@@ -323,9 +331,10 @@ const experience = {
           logo_path: "makercie.jpeg", // Replace with actual logo path or placeholder
           duration: "June 2023 – August 2024",
           location: "Groningen, Netherlands",
-          description:
-            "Contributed to robotics system development by integrating and configuring modular ROS nodes for coordinated functionality. Established reliable motor board communication with the central computer to support real-time autonomous control. Created internal and public-facing ROS tutorials covering node configuration, messaging protocols, and launch file management to streamline onboarding and collaboration.",
-          color: "#1ABC9C",
+          description: [
+            "Connected ROS nodes and motor controllers to support real-time autonomous robot control.",
+            "Wrote tutorials on ROS configuration, messaging and launch files for new contributors.",
+          ],
         },
       ],
     },
@@ -335,61 +344,75 @@ const experience = {
 // Projects Page
 const projectsHeader = {
   title: "Projects",
+  quote: "The sea of learning has no shore.",
   description:
-    "I have worked on a range of projects involving data science, reinforcement learning, and neural networks. Highlights include a publication about Physics-informed Graph Neural Networks model for pollution forecasting, adaptive DDPG for RL research, and financial time series prediction. I also built a deployed air quality forecasting app, bluffing agents using Theory of Mind, digit classification models, and a small-scale LLM project with attention mechanisms.",
-  avatar_image_path: "projects_image.svg",
+    "I’m always working on side projects to sharpen my skills and learn new ones by collaborating with others.",
 };
 
-const publicationsHeader = {
-  title: "Publications",
-  description: "Some of my published Articles, Blogs and Research.",
-  avatar_image_path: "projects_image.svg",
-};
-
-const publications = {
-  data: [
-    {
-      id: "PIGNN",
-      name:
-        "Physics-Informed Graph Neural Networks for Air Pollution Forecasting in the Netherlands",
-      createdAt: "2025-10-07T00:00:00Z",
-      description:
-        "Paper published in Proceedings of Machine Learning Research (PMLR) from European Conference on Artificial Intelligence (ECAI) 2025 ",
-      url:
-        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i1-m_D0AAAAJ&citation_for_view=i1-m_D0AAAAJ:9yKSN-GCB0IC",
-    },
-  ],
-};
+const projectSections = [
+  {
+    title: "Publications",
+    id: "publications",
+    items: [
+      {
+        name:
+          "Physics-Informed Graph Neural Networks for Air Pollution Forecasting in the Netherlands",
+        points: [
+          "Presented at the 2025 ECAI workshop on machine learning and differential equations and published in Proceedings of Machine Learning Research.",
+          "Combined physical constraints with patterns across time and location to forecast urban nitrogen dioxide levels in the Netherlands.",
+          "The model outperformed purely data-driven networks, and its advantage grew as training data became scarcer.",
+        ],
+        url: "https://proceedings.mlr.press/v277/assiotis25a.html",
+      },
+    ],
+  },
+  {
+    title: "More Projects",
+    id: "more-projects",
+    items: [
+      {
+        name: "Financial Time Series Prediction",
+        points: [
+          "Trained neural networks, including multilayer perceptrons, to forecast multiple financial time series from the M3 dataset.",
+          "Achieved a best symmetric mean absolute percentage error (sMAPE) of 6.69%.",
+        ],
+      },
+      {
+        name: "Efficient Vision-Language Models",
+        points: [
+          "Tested INT8 and INT4 quantisation on SmolVLM2-500M to explore how smaller models could save energy on devices with limited resources.",
+          "INT8 reduced memory use and cut latency by 33% while preserving near-baseline accuracy on the MME benchmark.",
+          "INT4 increased inference speed by 46% but lost more accuracy on complex reasoning tasks.",
+        ],
+      },
+      {
+        name: "Air Quality Forecast App",
+        points: [
+          "Built and deployed an app that forecasts pollutant levels from historical air quality readings.",
+          "Used lightweight decision trees to balance prediction speed and accuracy.",
+        ],
+      },
+    ],
+  },
+];
 
 // Contact Page
 const contactPageData = {
   contactSection: {
     title: "Contact Me",
-    profile_image_path: "/icons/rachel-hau.jpg",
+    welcome: "Thank you for visiting my portfolio!",
     description:
-      "Thank you for visiting my portfolio! If you have any questions, collaboration ideas, or just want to connect, feel free to reach out via email or connect with me on LinkedIn. I look forward to hearing from you!",
+      "If you have any questions, collaboration ideas, or just want to connect, feel free to reach out via email or connect with me on LinkedIn. I look forward to hearing from you!",
   },
-  blogSection: {
+  engineering: {
     title: "Driven by passion, defined by efficiency",
     subtitle:
-      "Born in Hong Kong, I bring precision, efficiency, and relentless commitment, building tech that empowers, not replaces.",
-    avatar_image_path: "city.svg",
+      "Born and raised in Hong Kong, I approach software engineering with precision, speed, and genuine passion. I focus on building technology that empowers people to do more, but never to replace them.",
   },
-  addressSection: {
-    title: "Intelligence is amplified, not artificial.",
+  ai: {
+    title: "Intelligence is artificial and amplified.",
     subtitle:
-      "I design systems where humans lead and AI supports, always with clarity, always with intent.",
-    // locality: "San Jose",
-    // country: "USA",
-    // region: "California",
-    // postalCode: "95129",
-    // streetAddress: "Saratoga Avenue",
-    avatar_image_path: "AIhuman.svg",
-    // location_map_link: "https://maps.app.goo.gl/NvYZqa34Wye4tpS17",
-  },
-  phoneSection: {
-    // title: "",
-    // subtitle: "",
+      "I believe in AI where people stay in control and technology serves as a force multiplier, always with clarity, always with intent.",
   },
 };
 
@@ -403,7 +426,6 @@ export {
   certifications,
   experience,
   projectsHeader,
-  publicationsHeader,
-  publications,
+  projectSections,
   contactPageData,
 };

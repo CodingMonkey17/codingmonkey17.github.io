@@ -1,198 +1,204 @@
-.contact-main {
-  width: 100%;
+.background-hero .social-media-div {
+  margin: 20px auto 10px;
 }
-
-.basic-contact {
-  margin-left: 5%;
-  margin-right: 5%;
-}
-
-.contact-heading-div {
-  display: flex;
-}
-
-.blog-heading-div {
-  display: flex;
-}
-
-.address-heading-div {
-  display: flex;
-  margin-top: 80px;
-}
-
-.blog-heading-div > * {
-  flex: 1;
-}
-
-.contact-heading-div > * {
-  flex: 1;
-}
-
-.address-heading-div > * {
-  flex: 1;
-}
-
-.contact-heading-img-div {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.blog-heading-img-div {
-  align-items: center;
-  justify-content: center;
-}
-
-.contact-heading-text-div {
-  text-align: center;
-}
-
-.blog-heading-text-div {
-  text-align: center;
-}
-
-.address-heading-text-div {
-  text-align: center;
-}
-
-.contact-heading-img-div > * {
-  max-width: 100%;
-  height: auto;
-}
-
-.blog-heading-img-div > * {
-  max-width: 100%;
-  height: auto;
-}
-
-.contact-heading-text {
-  font-size: 56px;
-  font-weight: 400;
-  font-family: "Google Sans Medium";
-  line-height: 1.1;
-  text-align: center;
-  margin-top: 60px;
-}
-
-.blog-heading-text {
-  font-size: 40px;
-  font-weight: 400;
-
-  font-family: "Ink Free";
-  line-height: 1.1;
-  text-align: center;
-  margin-top: 250px;
-}
-
-.address-heading-text {
-  font-size: 40px;
-  font-weight: 400;
-
-  font-family: "Ink Free";
-  line-height: 1.1;
-  text-align: center;
-  margin-top: 250px;
-}
-
-.contact-header-detail-text {
-  font-size: 20px;
-  line-height: 30px;
-  margin-top: 0px;
-  margin-left: 20px;
-  margin-right: 20px;
-  font-family: "Google Sans Medium";
-}
-
-.blog-header-detail-text {
-  font-size: 20px;
-  line-height: 30px;
-  margin-top: 0px;
-  margin-left: 20px;
-  margin-right: 20px;
-  font-family: "Google Sans Medium";
-}
-
-.resume-btn-div {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-}
-
-.blogsite-btn-div {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-}
-
-.address-btn-div {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  margin-top: 0;
-}
-
-@media (max-width: 1380px) {
-  .contact-heading-text {
-    font-size: 50px;
-    margin-top: 60px;
+@media (min-width: 801px) {
+  .background-hero.engineering svg {
+    grid-column: 2;
+    grid-row: 1;
   }
-
-  .blog-heading-text {
-    font-size: 50px;
-    margin-top: 40px;
+}
+.greeting-wave {
+  transform-origin: 316px 243px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .greeting-wave {
+    animation: greet 4s ease-in-out infinite;
+  }
+  .assistant-bot {
+    animation: pass-robot 7s ease-in-out infinite;
+  }
+  .offering {
+    animation: offer 7s ease-in-out infinite;
+  }
+  .receiving {
+    animation: receive 7s ease-in-out infinite;
+  }
+}
+@keyframes greet {
+  0%,
+  45%,
+  100% {
+    transform: rotate(0deg);
+  }
+  10%,
+  30% {
+    transform: rotate(9deg);
+  }
+  20%,
+  40% {
+    transform: rotate(-10deg);
+  }
+}
+@keyframes pass-robot {
+  0%,
+  15%,
+  94%,
+  100% {
+    transform: translateX(-36px);
+  }
+  40%,
+  47% {
+    transform: translateX(0);
+  }
+  72%,
+  84% {
+    transform: translateX(36px);
+    opacity: 1;
+  }
+  89% {
+    transform: translateX(36px);
+    opacity: 0;
+  }
+  90%,
+  94% {
+    opacity: 0;
+  }
+}
+@keyframes offer {
+  0%,
+  15%,
+  72%,
+  100% {
+    transform: translateX(0);
+  }
+  40%,
+  47% {
+    transform: translateX(17px);
+  }
+}
+@keyframes receive {
+  0%,
+  15%,
+  72%,
+  100% {
+    transform: translateX(0);
+  }
+  40%,
+  47% {
+    transform: translateX(-17px);
   }
 }
 
-@media (max-width: 768px) {
-  .contact-heading-text {
-    font-size: 30px;
-    margin-top: 0px;
+.background-hero .main-button {
+  margin: 0 auto;
+}
+.stride {
+  transform: rotate(20deg);
+}
+.shin {
+  transform: rotate(4deg);
+}
+.walker > g:first-child .stride {
+  transform: rotate(-20deg);
+}
+.walker > g:first-child .shin {
+  transform: rotate(0deg);
+}
+.coffee-arm {
+  transform-origin: 240px 139px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .walker {
+    animation: walking-height 0.72s ease-in-out infinite;
   }
-
-  .blog-heading-text {
-    font-size: 30px;
-    margin-top: 0px;
+  .stride {
+    animation: step 1.44s linear var(--phase) infinite;
   }
-
-  .address-heading-text {
-    font-size: 20px;
+  .shin {
+    animation: bend-knee 1.44s ease-in-out var(--phase) infinite;
   }
-
-  .blog-heading-div {
-    flex-direction: column-reverse;
-    margin-top: 60px;
+  .shoe {
+    animation: foot-roll 1.44s linear var(--phase) infinite;
   }
-
-  .address-heading-div {
-    flex-direction: column;
-    margin-top: 60px;
+  .coffee-arm {
+    animation: balance 1.44s ease-in-out infinite;
   }
-
-  .blog-heading-text-div {
-    margin-top: 40px;
+  .road-markings {
+    animation: road-scroll 0.72s linear infinite;
   }
-
-  .address-heading-text-div {
-    margin-top: 40px;
+}
+@keyframes road-scroll {
+  to {
+    stroke-dashoffset: 80;
   }
-
-  .contact-heading-div {
-    flex-direction: column;
+}
+@keyframes walking-height {
+  0%,
+  100% {
+    transform: translateY(5px);
   }
-
-  .contact-header-detail-text {
-    font-size: 16px;
-    margin-left: 0px;
-    margin-right: 0px;
-    line-height: normal;
-    text-align: center;
+  50% {
+    transform: translateY(-2px);
   }
-
-  .blog-header-detail-text {
-    font-size: 16px;
-    margin-left: 0px;
-    margin-right: 0px;
-    line-height: normal;
-    text-align: center;
+}
+@keyframes step {
+  0%,
+  100% {
+    transform: rotate(-22deg);
+  }
+  25% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(21deg);
+  }
+  60% {
+    transform: rotate(16deg);
+  }
+  83% {
+    transform: rotate(-23deg);
+  }
+}
+@keyframes bend-knee {
+  0%,
+  50%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(6deg);
+  }
+  69% {
+    transform: rotate(50deg);
+  }
+  84% {
+    transform: rotate(30deg);
+  }
+}
+@keyframes foot-roll {
+  0%,
+  100% {
+    transform: rotate(22deg);
+  }
+  25% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(-21deg);
+  }
+  69% {
+    transform: rotate(-12deg);
+  }
+  84% {
+    transform: rotate(-5deg);
+  }
+}
+@keyframes balance {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
   }
 }

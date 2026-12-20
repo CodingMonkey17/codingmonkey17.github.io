@@ -1,0 +1,84 @@
+.portrait-head {
+  transform-origin: 194px 149px;
+}
+.typing-hand {
+  transform-origin: 158px 234px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .working .portrait-head {
+    animation: thinking 7s ease-in-out infinite;
+  }
+  .working .typing-hand {
+    animation: typing 0.52s ease-in-out infinite;
+  }
+  .growth-line {
+    stroke-dasharray: 1;
+    animation: progress-line 4.5s ease-in-out infinite;
+  }
+}
+@keyframes thinking {
+  0%,
+  57%,
+  88%,
+  100% {
+    transform: rotate(4deg);
+  }
+  65%,
+  80% {
+    transform: rotate(-12deg);
+  }
+}
+@keyframes typing {
+  0%,
+  55%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-3deg);
+  }
+  79% {
+    transform: rotate(-2deg);
+  }
+}
+@keyframes progress-line {
+  0%,
+  8% {
+    stroke-dashoffset: 1;
+    opacity: 1;
+  }
+  68%,
+  86% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+.growth-tip {
+  offset-path: path("M306 123l17-19 14 8 24-27");
+  offset-distance: 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .growth-tip {
+    animation: progress-tip 4.5s ease-in-out infinite;
+  }
+}
+@keyframes progress-tip {
+  0%,
+  8% {
+    offset-distance: 0%;
+    opacity: 1;
+  }
+  68%,
+  86% {
+    offset-distance: 100%;
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}

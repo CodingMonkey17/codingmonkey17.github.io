@@ -4,7 +4,6 @@ import {
   greeting,
   socialMediaLinks,
   experience,
-  contactPageData,
   certifications,
 } from "../../portfolio.js";
 
@@ -42,20 +41,11 @@ function SeoHeader() {
     name: greeting.title,
     url: "https://codingmonkey17.github.io/",
     email: mail,
-    telephone: contactPageData.phoneSection?.subtitle,
     sameAs: sameAs,
     jobTitle: job.title,
     worksFor: {
       "@type": "Organization",
       name: job.company,
-    },
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: contactPageData.addressSection?.locality,
-      addressRegion: contactPageData.addressSection?.region,
-      addressCountry: contactPageData.addressSection?.country,
-      postalCode: contactPageData.addressSection?.postalCode,
-      streetAddress: contactPageData.addressSection?.streetAddress,
     },
     hasCredential: credentials,
   };

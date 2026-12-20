@@ -1,102 +1,53 @@
-import React, { Component } from "react";
+import React, { useEffect } from "react";
 import Header from "../../components/header/Header";
-// import Footer from "../../components/footer/Footer";
-import GithubRepoCard from "../../components/githubRepoCard/GithubRepoCard";
-import PublicationCard from "../../components/publicationsCard/PublicationCard";
-import Button from "../../components/button/Button";
 import TopButton from "../../components/topButton/TopButton";
-import { Fade } from "react-reveal";
-import {
-  greeting,
-  projectsHeader,
-  publicationsHeader,
-  publications,
-} from "../../portfolio.js";
-import ProjectsData from "../../shared/opensource/projects.json";
+import { projectsHeader, projectSections } from "../../portfolio";
 import "./Projects.css";
 import ProjectsImg from "./ProjectsImg";
 
-class Projects extends Component {
-  render() {
-    const theme = this.props.theme;
-    return (
-      <div className="projects-main">
-        <Header theme={theme} />
-        <div className="basic-projects">
-          <Fade bottom duration={2000} distance="40px">
-            <div className="projects-heading-div">
-              <div className="projects-heading-img-div">
-                {/* <img
-											src={require(`../../assets/images/${projectsHeader["avatar_image_path"]}`)}
-											alt=""
-										/> */}
-                <ProjectsImg theme={theme} />
-              </div>
-              <div className="projects-heading-text-div">
-                <h1
-                  className="projects-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {projectsHeader.title}
-                </h1>
-                <p
-                  className="projects-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {projectsHeader["description"]}
-                </p>
-              </div>
-            </div>
-          </Fade>
-        </div>
-        <div className="repo-cards-div-main">
-          {ProjectsData.data.map((repo) => {
-            return <GithubRepoCard repo={repo} theme={theme} />;
-          })}
-        </div>
-        <Button
-          text={"More Projects"}
-          className="project-button"
-          href={greeting.githubProfile}
-          newTab={true}
-          theme={theme}
-        />
+export default function Projects({ theme, location }) {
+  useEffect(() => {
+    if (location.hash === "#publications") {
+      document.getElementById("publications").scrollIntoView();
+    }
+  }, [location.hash]);
 
-        {/* Publications  */}
-        {publications.data.length > 0 ? (
-          <div className="basic-projects">
-            <Fade bottom duration={2000} distance="40px">
-              <div className="publications-heading-div">
-                <div className="publications-heading-text-div">
-                  <h1
-                    className="publications-heading-text"
-                    style={{ color: theme.text }}
-                  >
-                    {publicationsHeader.title}
-                  </h1>
-                  <p
-                    className="projects-header-detail-text subTitle"
-                    style={{ color: theme.secondaryText }}
-                  >
-                    {publicationsHeader["description"]}
-                  </p>
-                </div>
-              </div>
-            </Fade>
+  return (
+    <div className="background-page">
+      <Header theme={theme} />
+      <main>
+        <div className="background-hero">
+          <ProjectsImg />
+          <div>
+            <h1>{projectsHeader.title}</h1>
+            <blockquote>“{projectsHeader.quote}”</blockquote>
+            <p>{projectsHeader.description}</p>
           </div>
-        ) : null}
-
-        <div className="repo-cards-div-main">
-          {publications.data.map((pub) => {
-            return <PublicationCard pub={pub} theme={theme} />;
-          })}
         </div>
-
-        {/* <Footer theme={this.props.theme} onToggle={this.props.onToggle} /> */}
-        <TopButton theme={this.props.theme} />
-      </div>
-    );
-  }
+        {projectSections.map(({ id, title, items }) => (
+          <section className="project-section" key={id} id={id}>
+            <h2>{title}</h2>
+            {items.map(({ name, points, url }) => (
+              <article key={name}>
+                <div>
+                  <h3>{name}</h3>
+                  <ul>
+                    {points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                </div>
+                {url && (
+                  <a href={url} target="_blank" rel="noopener noreferrer">
+                    Read paper ↗
+                  </a>
+                )}
+              </article>
+            ))}
+          </section>
+        ))}
+      </main>
+      <TopButton theme={theme} />
+    </div>
+  );
 }
-
-export default Projects;

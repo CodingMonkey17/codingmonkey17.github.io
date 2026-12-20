@@ -1,215 +1,189 @@
-import React, { Component } from "react";
+import React from "react";
+import globe from "./globe.svg";
 
-export default class EducationImg extends Component {
-  render() {
-    const theme = this.props.theme;
-    return (
-      <svg
-        id="eb113788-f1f1-4c1f-be62-f1d0ea2e1eb6"
-        data-name="Layer 1"
-        xmlns="http://www.w3.org/2000/svg"
-        // xmlns:xlink="http://www.w3.org/1999/xlink"
-        width="795.39431"
-        height="574.03802"
-        viewBox="0 0 795.39431 574.03802"
+function HongKong() {
+  return (
+    <g className="hong-kong">
+      <g transform="translate(-51 52) scale(.6)">
+        <circle cx="213" cy="114" r="36" fill="#ffb156" />
+        <path stroke="#64243a" strokeWidth="3" d="M161 90V65m9 31V73" />
+        <path fill="#813448" d="M155 212V88l25 20v33l14 12v59Z" />
+        <path
+          fill="none"
+          stroke="#ffe0a2"
+          strokeWidth="2"
+          d="M157 92l21 49h-21l35 35h-35l35 33m-14-101-21 33m21 0-21 35 35-23"
+        />
+        <path fill="#92344a" d="M208 212V107l4-16h4V80h13v11h4l4 16v105Z" />
+        <path
+          stroke="#f8c487"
+          strokeWidth="3"
+          d="M214 106v93m8-109v109m8-93v93"
+        />
+        <path fill="#d96c48" d="M123 212v-63l12-24 12 24v63Z" />
+        <path
+          stroke="#ffe498"
+          strokeWidth="10"
+          strokeDasharray="4 6"
+          d="M135 152v52"
+        />
+        <path stroke="#914359" strokeWidth="4" d="M109 213h147m-130 10h111" />
+      </g>
+      <g transform="translate(373 186)">
+        <path
+          stroke="#724339"
+          strokeWidth="3"
+          d="M25 51L5 81m42-30 20 30M10 75h52M18 65h37"
+        />
+        <path
+          fill="#d4b8a5"
+          stroke="#693347"
+          strokeWidth="2"
+          d="M46 2l43 17v31L45 62Z"
+        />
+        <path
+          stroke="#592d3c"
+          strokeWidth="12"
+          strokeDasharray="6 3"
+          d="M58 19l30 8"
+        />
+        <path stroke="#c33936" strokeWidth="5" d="M56 45l32-5" />
+        <rect
+          x="7"
+          width="50"
+          height="62"
+          rx="12"
+          fill="#c33839"
+          stroke="#683142"
+          strokeWidth="2"
+        />
+        <rect x="11" y="6" width="42" height="33" rx="8" fill="#42242c" />
+        <path stroke="#ffc574" strokeWidth="3" d="M22 12h20" />
+        <path fill="#b9d1c9" d="M15 18h15v16H15zm19 0h15v16H34z" />
+        <path fill="#f3e5d2" d="M9 42h46v7H9Z" />
+        <circle cx="17" cy="50" r="4" fill="#ffe693" />
+        <circle cx="47" cy="50" r="4" fill="#ffe693" />
+        <path stroke="#562437" strokeWidth="5" d="M23 60h18" />
+      </g>
+    </g>
+  );
+}
+
+function CanalHouse({ x, y, color, stepped }) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <path
+        fill={color}
+        stroke="#62243a"
+        strokeWidth="2"
+        d={
+          stepped
+            ? "M0 112V0h6v-8h6v-9h14v9h6v8h6v112Z"
+            : "M0 112V0Q10 0 11-13Q19-24 27-13Q28 0 38 0v112Z"
+        }
+      />
+      <path stroke="#fff1ce" strokeWidth="3" d="M0 1h38M16-8h6" />
+      {[9, 20, 31].map((x) => (
+        <path
+          key={x}
+          stroke="#ffdfad"
+          strokeWidth="6"
+          strokeDasharray="12 8"
+          d={`M${x} 10v76`}
+        />
+      ))}
+    </g>
+  );
+}
+
+function Netherlands() {
+  return (
+    <g className="netherlands">
+      <g transform="translate(373 75) scale(.7)">
+        <CanalHouse x={0} y={42} color="#ae6356" stepped />
+        <CanalHouse x={39} y={20} color="#883346" />
+        <CanalHouse x={78} y={35} color="#ce8155" stepped />
+        <path fill="#96ada1" d="M-5 126h129l-10 33H4Z" />
+        <path
+          stroke="#fff1ce"
+          strokeWidth="3"
+          d="M7 136h35m6 11h49m-27-10h31"
+        />
+      </g>
+      <g transform="translate(10 211)">
+        <path fill="#96ada1" d="M0 26h104L90 47H14Z" />
+        <path fill="#712a3b" d="M0 13Q52-5 104 13v16H85Q52-7 19 29H0Z" />
+        <path
+          fill="none"
+          stroke="#582634"
+          strokeWidth="2"
+          d="M0 6Q52-12 104 6M10 3v10M38-2v8M66-2v8M94 3v10"
+        />
+        <path fill="#a34a3d" d="M30 30h46l-10 7H38Z" />
+        <path fill="#fff5d5" d="M38 29l5-7h17l6 7Z" />
+      </g>
+    </g>
+  );
+}
+
+export default function EducationImg() {
+  return (
+    <svg
+      className="journey"
+      viewBox="0 0 480 360"
+      role="img"
+      aria-label="From Hong Kong’s skyline to the canals of the Netherlands"
+    >
+      <defs>
+        <clipPath id="journey-window">
+          <circle cx="240" cy="177" r="142" />
+        </clipPath>
+      </defs>
+      <g transform="translate(48 35.4) scale(.8)">
+        <g clipPath="url(#journey-window)">
+          <g className="journey-map">
+            <image href={globe} width="480" height="360" />
+            <path
+              className="journey-route"
+              d="M344 181 Q278 43 167 114"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeDasharray="5 6"
+            />
+          </g>
+          <g fill="currentColor" stroke="#fff9ed" strokeWidth="2">
+            <g className="journey-pin">
+              <path d="M0 0 Q-16 -19 -16 -28 A16 16 0 1 1 16 -28 Q16 -19 0 0Z" />
+              <circle cy="-28" r="5" fill="#fff9ed" />
+            </g>
+            <path
+              className="journey-plane"
+              strokeLinejoin="round"
+              d="M22 0Q20-4 13-4H6L-5-21H-10L-5-4H-15L-20-10H-23L-21 0-23 10H-20L-15 4H-5L-10 21H-5L6 4H13Q20 4 22 0Z"
+            />
+          </g>
+        </g>
+        <circle cx="240" cy="177" r="142" stroke="#b37c70" fill="none" />
+      </g>
+      <HongKong />
+      <Netherlands />
+      <g
+        fill="currentColor"
+        textAnchor="middle"
+        fontFamily="Kalam, cursive"
+        fontSize="22"
       >
-        <defs>
-          <linearGradient
-            id="b2a81085-935f-40be-bb27-75940df8c338"
-            x1="-450.78971"
-            y1="2803.04671"
-            x2="-450.78971"
-            y2="2729.34772"
-            gradientTransform="translate(3217.53309 1009.65784) rotate(90)"
-            gradientUnits="userSpaceOnUse"
-          >
-            <stop offset="0" stopColor="gray" stopOpacity="0.25" />
-            <stop offset="0.53514" stopColor="gray" stopOpacity="0.12" />
-            <stop offset="1" stopColor="gray" stopOpacity="0.1" />
-          </linearGradient>
-        </defs>
-        <title>Graduation</title>
-        <ellipse
-          cx="232.05775"
-          cy="450.06897"
-          rx="35.09476"
-          ry="5.26421"
-          transform="translate(-476.55674 294.92367) rotate(-63.61079)"
-          fill="#e0e0e0"
-        />
-        <ellipse
-          cx="670.57742"
-          cy="667.85592"
-          rx="35.09476"
-          ry="3.57677"
-          transform="translate(-428.03695 808.73554) rotate(-63.61079)"
-          fill="#e0e0e0"
-        />
-        <rect
-          x="397.95325"
-          y="566.93514"
-          width="21.05685"
-          height="70.18951"
-          transform="translate(274.52069 -285.26226) rotate(39.54732)"
-          fill="#f55f44"
-        />
-        <rect
-          x="409.32507"
-          y="573.56618"
-          width="23.69234"
-          height="70.18951"
-          transform="translate(489.54965 1134.58125) rotate(-166.7689)"
-          opacity="0.05"
-        />
-        <rect
-          x="411.92558"
-          y="573.86778"
-          width="21.05685"
-          height="70.18951"
-          transform="translate(492.0121 1135.47005) rotate(-166.7689)"
-          fill="#f55f44"
-        />
-        <rect
-          x="414.48638"
-          y="314.08219"
-          width="73.69899"
-          height="489.57186"
-          transform="translate(-452.20218 551.7936) rotate(-63.61079)"
-          fill="url(#b2a81085-935f-40be-bb27-75940df8c338)"
-        />
-        <path
-          d="M655.01556,699.105c-8.584-4.11751-444.8438-220.718-438.55625-217.5983,24.21371-36.95739,31.19689-62.87545,31.19689-62.87545l438.55625,217.5983S670.81132,663.25857,655.01556,699.105Z"
-          transform="translate(-202.30284 -162.98099)"
-          fill="#f5f5f5"
-        />
-        <rect
-          x="421.72508"
-          y="519.09383"
-          width="40.35897"
-          height="70.18951"
-          transform="translate(90.06389 -301.64381) rotate(26.38921)"
-          opacity="0.05"
-        />
-        <rect
-          x="423.47981"
-          y="519.09383"
-          width="36.8495"
-          height="70.18951"
-          transform="translate(90.06389 -301.64381) rotate(26.38921)"
-          fill="#f55f44"
-        />
-        <rect
-          x="428.83545"
-          y="518.70387"
-          width="24.56633"
-          height="70.18951"
-          transform="translate(89.80867 -301.33512) rotate(26.38921)"
-          opacity="0.05"
-        />
-        <rect
-          x="430.59019"
-          y="518.70387"
-          width="21.05685"
-          height="70.18951"
-          transform="translate(89.80867 -301.33512) rotate(26.38921)"
-          fill="#f55f44"
-        />
-        <circle cx="261.30557" cy="563.92499" r="2.92569" fill="#dbdbdb" />
-        <g opacity="0.5">
-          <rect x="29.39431" y="482" width="3" height="17" fill="#47e6b1" />
-          <rect
-            x="231.69716"
-            y="644.98099"
-            width="3"
-            height="17"
-            transform="translate(684.3753 257.30284) rotate(90)"
-            fill="#47e6b1"
-          />
-        </g>
-        <g opacity="0.5">
-          <rect x="785.39431" y="270" width="3" height="17" fill="#47e6b1" />
-          <rect
-            x="987.69716"
-            y="432.98099"
-            width="3"
-            height="17"
-            transform="translate(1228.3753 -710.69716) rotate(90)"
-            fill="#47e6b1"
-          />
-        </g>
-        <g opacity="0.5">
-          <rect x="47.39431" y="59" width="3" height="17" fill="#47e6b1" />
-          <rect
-            x="249.69716"
-            y="221.98099"
-            width="3"
-            height="17"
-            transform="translate(279.3753 -183.69716) rotate(90)"
-            fill="#47e6b1"
-          />
-        </g>
-        <g opacity="0.5">
-          <rect x="695.39431" y="33" width="3" height="17" fill="#47e6b1" />
-          <rect
-            x="897.69716"
-            y="195.98099"
-            width="3"
-            height="17"
-            transform="translate(901.3753 -857.69716) rotate(90)"
-            fill="#47e6b1"
-          />
-        </g>
-        <path
-          d="M214.59252,416.4373a3.67458,3.67458,0,0,1-2.04749-4.441,1.76592,1.76592,0,0,0,.0799-.40754h0a1.84257,1.84257,0,0,0-3.31045-1.22119h0a1.76637,1.76637,0,0,0-.2039.3618,3.67459,3.67459,0,0,1-4.441,2.04749,1.766,1.766,0,0,0-.40754-.07991h0a1.84258,1.84258,0,0,0-1.22119,3.31045h0a1.76606,1.76606,0,0,0,.3618.20389,3.67462,3.67462,0,0,1,2.04749,4.441,1.76594,1.76594,0,0,0-.07991.40754h0a1.84257,1.84257,0,0,0,3.31045,1.22119h0a1.7659,1.7659,0,0,0,.2039-.3618,3.67459,3.67459,0,0,1,4.441-2.04749,1.76665,1.76665,0,0,0,.40755.07991h0a1.84257,1.84257,0,0,0,1.22119-3.31045h0A1.76684,1.76684,0,0,0,214.59252,416.4373Z"
-          transform="translate(-202.30284 -162.98099)"
-          fill="#4d8af0"
-          opacity="0.5"
-        />
-        <path
-          d="M386.59252,219.4373a3.67458,3.67458,0,0,1-2.04749-4.441,1.76592,1.76592,0,0,0,.0799-.40754h0a1.84257,1.84257,0,0,0-3.31045-1.22119h0a1.76637,1.76637,0,0,0-.2039.3618,3.67459,3.67459,0,0,1-4.441,2.04749,1.766,1.766,0,0,0-.40754-.07991h0a1.84258,1.84258,0,0,0-1.22119,3.31045h0a1.76606,1.76606,0,0,0,.3618.20389,3.67462,3.67462,0,0,1,2.04749,4.441,1.76594,1.76594,0,0,0-.07991.40754h0a1.84257,1.84257,0,0,0,3.31045,1.22119h0a1.7659,1.7659,0,0,0,.2039-.3618,3.67459,3.67459,0,0,1,4.441-2.04749,1.76665,1.76665,0,0,0,.40755.07991h0a1.84257,1.84257,0,0,0,1.22119-3.31045h0A1.76684,1.76684,0,0,0,386.59252,219.4373Z"
-          transform="translate(-202.30284 -162.98099)"
-          fill="#4d8af0"
-          opacity="0.5"
-        />
-        <path
-          d="M596.59252,730.4373a3.67458,3.67458,0,0,1-2.04749-4.441,1.76592,1.76592,0,0,0,.0799-.40754h0a1.84257,1.84257,0,0,0-3.31045-1.22119h0a1.76637,1.76637,0,0,0-.2039.3618,3.67459,3.67459,0,0,1-4.441,2.04749,1.766,1.766,0,0,0-.40754-.07991h0a1.84258,1.84258,0,0,0-1.22119,3.31045h0a1.76606,1.76606,0,0,0,.3618.20389,3.67462,3.67462,0,0,1,2.04749,4.441,1.76594,1.76594,0,0,0-.07991.40754h0a1.84257,1.84257,0,0,0,3.31045,1.22119h0a1.7659,1.7659,0,0,0,.2039-.3618,3.67459,3.67459,0,0,1,4.441-2.04749,1.76665,1.76665,0,0,0,.40755.07991h0a1.84257,1.84257,0,0,0,1.22119-3.31045h0A1.76684,1.76684,0,0,0,596.59252,730.4373Z"
-          transform="translate(-202.30284 -162.98099)"
-          fill="#4d8af0"
-          opacity="0.5"
-        />
-        <circle cx="759.39431" cy="444" r="6" fill="#f55f44" opacity="0.5" />
-        <circle cx="627.39431" cy="482" r="6" fill="#4d8af0" opacity="0.5" />
-        <circle cx="103.39431" cy="541" r="6" fill="#47e6b1" opacity="0.5" />
-        <circle cx="411.39431" cy="6" r="6" fill="#f55f44" opacity="0.5" />
-        <path
-          d="M407.19716,520.481l-24,36s8,37,185,36,191-36,191-36l-33-48-101-69Z"
-          transform="translate(-202.30284 -162.98099)"
-          fill={theme.imageHighlight}
-        />
-        <path
-          d="M407.19716,520.481l-24,36s8,37,185,36,191-36,191-36l-33-48-101-69Z"
-          transform="translate(-202.30284 -162.98099)"
-          opacity="0.15"
-        />
-        <polygon
-          points="715.394 224 400.394 363 16.394 224 368.394 64 541.184 143.67 547.374 146.53 715.394 224"
-          fill={theme.imageHighlight}
-        />
-        <polygon
-          points="715.394 224 400.394 363 16.394 224 368.394 64 541.184 143.67 547.374 146.53 715.394 224"
-          opacity="0.15"
-        />
-        <polygon
-          points="553.894 257.32 547.894 257.68 541.184 143.67 547.374 146.53 553.894 257.32"
-          fill="#f5f5f5"
-        />
-        <path
-          d="M411.19716,386.481l-28,170s201-65,376,0l-26-180S498.19716,347.481,411.19716,386.481Z"
-          transform="translate(-202.30284 -162.98099)"
-          fill={theme.imageHighlight}
-        />
-        <ellipse cx="553.39431" cy="272" rx="29" ry="20" fill="#f5f5f5" />
-      </svg>
-    );
-  }
+        <text className="hong-kong" x="240" y="325">
+          Hong Kong
+        </text>
+        <text className="netherlands" x="240" y="325">
+          Netherlands
+        </text>
+        <text className="journey-route" x="240" y="325">
+          Hong Kong → Netherlands
+        </text>
+      </g>
+    </svg>
+  );
 }
