@@ -1,141 +1,53 @@
-import React, { Component } from "react";
+import React from "react";
 import Header from "../../components/header/Header";
-// import Footer from "../../components/footer/Footer";
 import TopButton from "../../components/topButton/TopButton";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
-// import BlogsImg from "./BlogsImg";
-// import AddressImg from "./AddressImg";
-import { Fade } from "react-reveal";
+import { Welcome, Commute, RobotHandoff } from "./ContactScenes";
+import { greeting, contactPageData } from "../../portfolio";
 import "./ContactComponent.css";
-import { greeting, contactPageData } from "../../portfolio.js";
 
-const ContactData = contactPageData.contactSection;
-const blogSection = contactPageData.blogSection;
-const addressSection = contactPageData.addressSection;
-const phoneSection = contactPageData.phoneSection;
+const { contactSection, engineering, ai } = contactPageData;
 
-class Contact extends Component {
-  render() {
-    const theme = this.props.theme;
-    return (
-      <div className="contact-main">
-        <Header theme={theme} />
-        <div className="basic-contact">
-          <Fade bottom duration={1000} distance="40px">
-            <div className="contact-heading-div">
-              <div className="contact-heading-img-div">
-                <img
-                  src={process.env.PUBLIC_URL + ContactData.profile_image_path}
-                  alt=""
-                />
-              </div>
-              <div className="contact-heading-text-div">
-                <h1
-                  className="contact-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {ContactData["title"]}
-                </h1>
-                <p
-                  className="contact-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {ContactData["description"]}
-                </p>
-                <SocialMedia theme={theme} />
-                <div className="resume-btn-div">
-                  <Button
-                    text="See My Resume"
-                    newTab={true}
-                    href={greeting.resumeLink}
-                    theme={theme}
-                  />
-                </div>
-              </div>
-            </div>
-          </Fade>
-          <Fade bottom duration={1000} distance="40px">
-            <div className="blog-heading-div">
-              <div className="blog-heading-text-div">
-                <h1 className="blog-heading-text" style={{ color: theme.text }}>
-                  {blogSection["title"]}
-                </h1>
-                <p
-                  className="blog-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {blogSection["subtitle"]}
-                </p>
-                <div className="blogsite-btn-div">
-                  {/* <Button
-                    text="Visit My Blogsite"
-                    newTab={true}
-                    href={blogSection.link}
-                    theme={theme}
-                  /> */}
-                </div>
-              </div>
-              <div className="blog-heading-img-div">
-                <img
-                  src={require(`../../assets/images/${blogSection["avatar_image_path"]}`)}
-                  alt=""
-                />
-                {/* <BlogsImg theme={theme} /> */}
-              </div>
-            </div>
-          </Fade>
-          <Fade bottom duration={1000} distance="40px">
-            <div className="address-heading-div">
-              <div className="contact-heading-img-div">
-                <img
-                  src={require(`../../assets/images/${addressSection["avatar_image_path"]}`)}
-                  alt=""
-                />
-                {/* <AddressImg theme={theme} /> */}
-              </div>
-              <div className="address-heading-text-div">
-                <h1
-                  className="address-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {addressSection["title"]}
-                </h1>
-                <p
-                  className="contact-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {addressSection["subtitle"]}
-                </p>
-                <h1
-                  className="address-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {phoneSection["title"]}
-                </h1>
-                <p
-                  className="contact-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {phoneSection["subtitle"]}
-                </p>
-                <div className="address-btn-div">
-                  {/* <Button
-                    text="Visit on Google Maps"
-                    newTab={true}
-                    href={addressSection.location_map_link}
-                    theme={theme}
-                  /> */}
-                </div>
-              </div>
-            </div>
-          </Fade>
+export default function Contact({ theme }) {
+  return (
+    <div className="background-page">
+      <Header theme={theme} />
+      <main>
+        <div className="background-hero">
+          <Welcome />
+          <div>
+            <h1>{contactSection.title}</h1>
+            <p>
+              {contactSection.welcome}
+              <br />
+              {contactSection.description}
+            </p>
+            <SocialMedia theme={theme} />
+            <Button
+              text="See My Resume"
+              newTab
+              href={greeting.resumeLink}
+              theme={theme}
+            />
+          </div>
         </div>
-        {/* <Footer theme={this.props.theme} onToggle={this.props.onToggle} /> */}
-        <TopButton theme={this.props.theme} />
-      </div>
-    );
-  }
+        <div className="background-hero engineering">
+          <Commute />
+          <div>
+            <blockquote>{engineering.title}</blockquote>
+            <p>{engineering.subtitle}</p>
+          </div>
+        </div>
+        <div className="background-hero">
+          <RobotHandoff />
+          <div>
+            <blockquote>{ai.title}</blockquote>
+            <p>{ai.subtitle}</p>
+          </div>
+        </div>
+      </main>
+      <TopButton theme={theme} />
+    </div>
+  );
 }
-
-export default Contact;

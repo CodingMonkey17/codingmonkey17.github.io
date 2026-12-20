@@ -168,8 +168,33 @@ export function City() {
         strokeDasharray="6"
         d="M100 229L282 138M106 138L296 233"
       />
+      <g transform="translate(125 216.5) rotate(-26.565)">
+        <g className="traffic">
+          <ellipse cy="4" rx="17" ry="3" fill="#57302d" opacity=".22" />
+          <path
+            fill="#c94c42"
+            stroke="#661c32"
+            strokeLinejoin="round"
+            d="M-16 2v-7l4-1 4-7H4l7 7 5 2v6Z"
+          />
+          <path fill="#fff2d6" d="M-10-6l3-5h4v5ZM-1-11h4l5 5h-9Z" />
+          <path stroke="#ffda91" strokeWidth="2" d="M12-3h4" />
+          <path stroke="#832339" d="M-2-5v6M-16 1h32" />
+          {[-10, 10].map((x) => (
+            <circle
+              key={x}
+              cx={x}
+              cy="2"
+              r="2.7"
+              fill="#f2d6aa"
+              stroke="#39232b"
+              strokeWidth="2.4"
+            />
+          ))}
+        </g>
+      </g>
       <Building x={188} y={150} h={97} />
-      <Building x={226} y={154} h={60} />
+      <Building x={222} y={144} h={60} />
       <Building x={99} y={207} h={64} />
       <Building x={144} y={189} h={37} />
       <Building x={279} y={201} h={48} />
@@ -177,24 +202,13 @@ export function City() {
         [202, 248],
         [235, 232],
         [62, 180],
-        [149, 215],
+        [158, 222],
       ].map(([x, y]) => (
         <g key={x} transform={"translate(" + x + " " + y + ")"}>
           <path stroke="#5d4834" strokeWidth="3" d="M0 0V-24" />
           <ellipse cy="-25" rx="10" ry="17" fill="#79836a" />
         </g>
       ))}
-      <g transform="translate(134 212) rotate(-26)">
-        <rect
-          className="traffic"
-          x="-10"
-          y="-5"
-          rx="4"
-          width="21"
-          height="10"
-          fill="currentColor"
-        />
-      </g>
       <g stroke="currentColor" fill="none" strokeWidth="3">
         <path d="M77 88q22 -21 44 0M85 97q14 -13 28 0" />
         <circle cx="99" cy="104" r="2" />

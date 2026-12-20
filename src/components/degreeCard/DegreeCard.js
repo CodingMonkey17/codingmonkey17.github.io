@@ -1,5 +1,6 @@
 import React, { Component } from "react";
 import "./DegreeCard.css";
+import { Link } from "react-router-dom";
 import { Fade, Flip } from "react-reveal";
 
 class DegreeCard extends Component {
@@ -47,13 +48,20 @@ class DegreeCard extends Component {
               </div>
             </div>
             <div className="body-content">
-              {degree.descriptions.map((sentence) => {
-                return (
-                  <p className="content-list" style={{ color: theme.text }}>
+              <ul className="degree-points">
+                {degree.descriptions.map((sentence, index) => (
+                  <li key={sentence}>
                     {sentence}
-                  </p>
-                );
-              })}
+                    {degree.publication &&
+                      index === degree.descriptions.length - 1 && (
+                        <Link to={degree.publication}>
+                          {" "}
+                          Read about the paper
+                        </Link>
+                      )}
+                  </li>
+                ))}
+              </ul>
               {degree.website_link && (
                 <a
                   href={degree.website_link}

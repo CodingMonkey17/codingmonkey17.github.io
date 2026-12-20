@@ -184,7 +184,11 @@ export default function Gallery() {
             }}
             onClick={() => setManual(manual !== null ? null : i)}
           >
-            <img src={"/moments/" + id + ".webp"} alt="" />
+            <img
+              src={`/moments/${active === i ? "" : "thumb/"}${id}.webp`}
+              decoding="async"
+              alt=""
+            />
             {active === i && (
               <span>
                 <strong>{title}</strong>
