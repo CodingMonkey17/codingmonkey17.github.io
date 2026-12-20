@@ -2,7 +2,6 @@ import React from "react";
 import { Helmet } from "react-helmet";
 import {
   greeting,
-  seo,
   socialMediaLinks,
   experience,
   contactPageData,
@@ -41,7 +40,7 @@ function SeoHeader() {
     "@context": "https://schema.org/",
     "@type": "Person",
     name: greeting.title,
-    url: seo?.og?.url,
+    url: "https://codingmonkey17.github.io/",
     email: mail,
     telephone: contactPageData.phoneSection?.subtitle,
     sameAs: sameAs,
@@ -62,11 +61,6 @@ function SeoHeader() {
   };
   return (
     <Helmet>
-      <title>{seo.title}</title>
-      <meta name="description" content={seo.description} />
-      <meta property="og:title" content={seo?.og?.title} />
-      <meta property="og:type" content={seo?.og?.type} />
-      <meta property="og:url" content={seo?.og?.url} />
       <script type="application/ld+json">{JSON.stringify(data)}</script>
     </Helmet>
   );
